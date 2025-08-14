@@ -1,0 +1,1046 @@
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\appsettings.Development.json
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\appsettings.json
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.staticwebassets.endpoints.json
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.exe
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.deps.json
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.runtimeconfig.json
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.dll
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.pdb
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.csproj.AssemblyReference.cache
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.AssemblyInfoInputs.cache
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.AssemblyInfo.cs
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.csproj.CoreCompileInputs.cache
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.MvcApplicationPartsAssemblyInfo.cs
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.MvcApplicationPartsAssemblyInfo.cache
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\scopedcss\bundle\MessagingApp.styles.css
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\staticwebassets.build.json
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\staticwebassets.development.json
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\Messagin.063D81F2.Up2Date
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.dll
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\refint\MessagingApp.dll
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.pdb
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.genruntimeconfig.cache
+D:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\ref\MessagingApp.dll
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\appsettings.Development.json
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\appsettings.json
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.staticwebassets.endpoints.json
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.exe
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.deps.json
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.runtimeconfig.json
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.dll
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.pdb
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.OpenApi.dll
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.csproj.AssemblyReference.cache
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\rpswa.dswa.cache.json
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.GeneratedMSBuildEditorConfig.editorconfig
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.AssemblyInfoInputs.cache
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.AssemblyInfo.cs
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.csproj.CoreCompileInputs.cache
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.MvcApplicationPartsAssemblyInfo.cs
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.MvcApplicationPartsAssemblyInfo.cache
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.sourcelink.json
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\rjimswa.dswa.cache.json
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\scopedcss\bundle\MessagingApp.styles.css
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\staticwebassets.build.json
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\staticwebassets.build.json.cache
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\staticwebassets.development.json
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\Messagin.063D81F2.Up2Date
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.dll
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\refint\MessagingApp.dll
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.pdb
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.genruntimeconfig.cache
+F:\Aplicatii C#\RestfulAPPS\MessagingApp\obj\Debug\net9.0\ref\MessagingApp.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\appsettings.Development.json
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\appsettings.json
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.staticwebassets.endpoints.json
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.exe
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.deps.json
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.runtimeconfig.json
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\MessagingApp.pdb
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.csproj.AssemblyReference.cache
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.AssemblyInfoInputs.cache
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.AssemblyInfo.cs
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.csproj.CoreCompileInputs.cache
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.MvcApplicationPartsAssemblyInfo.cs
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.MvcApplicationPartsAssemblyInfo.cache
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.sourcelink.json
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\scopedcss\bundle\MessagingApp.styles.css
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\staticwebassets.build.json
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\staticwebassets.development.json
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\Messagin.063D81F2.Up2Date
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\refint\MessagingApp.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.pdb
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\MessagingApp.genruntimeconfig.cache
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\obj\Debug\net9.0\ref\MessagingApp.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Azure.Core.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Azure.Identity.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Humanizer.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.ClientModel.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.CodeDom.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.Formats.Asn1.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.Memory.Data.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.Text.Json.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Aplicatii C#\MESSAGEAPP\RestfulAPPS\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\appsettings.Development.json
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\appsettings.json
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.staticwebassets.endpoints.json
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.exe
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.deps.json
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.runtimeconfig.json
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.pdb
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Azure.Core.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Azure.Identity.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Humanizer.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.ClientModel.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.CodeDom.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Formats.Asn1.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Memory.Data.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Text.Json.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.csproj.AssemblyReference.cache
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.AssemblyInfoInputs.cache
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.AssemblyInfo.cs
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.csproj.CoreCompileInputs.cache
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.MvcApplicationPartsAssemblyInfo.cs
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.MvcApplicationPartsAssemblyInfo.cache
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\scopedcss\bundle\MessagingApp.styles.css
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\staticwebassets.build.json
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\staticwebassets.development.json
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\Messagin.063D81F2.Up2Date
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\refint\MessagingApp.dll
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.pdb
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.genruntimeconfig.cache
+D:\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\ref\MessagingApp.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\appsettings.Development.json
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\appsettings.json
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.staticwebassets.endpoints.json
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.exe
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.deps.json
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.runtimeconfig.json
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.pdb
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Azure.Core.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Azure.Identity.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Humanizer.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.ClientModel.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.CodeDom.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Memory.Data.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.csproj.AssemblyReference.cache
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.AssemblyInfoInputs.cache
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.AssemblyInfo.cs
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.csproj.CoreCompileInputs.cache
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.MvcApplicationPartsAssemblyInfo.cs
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.MvcApplicationPartsAssemblyInfo.cache
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\scopedcss\bundle\MessagingApp.styles.css
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\staticwebassets.build.json
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\staticwebassets.development.json
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\Messagin.063D81F2.Up2Date
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\refint\MessagingApp.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.pdb
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.genruntimeconfig.cache
+C:\GitProjects\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\ref\MessagingApp.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\appsettings.json
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.staticwebassets.endpoints.json
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.exe
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.deps.json
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.runtimeconfig.json
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\MessagingApp.pdb
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Humanizer.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Formats.Asn1.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.csproj.AssemblyReference.cache
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.AssemblyInfoInputs.cache
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.AssemblyInfo.cs
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.csproj.CoreCompileInputs.cache
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\scopedcss\bundle\MessagingApp.styles.css
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\Messagin.063D81F2.Up2Date
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\refint\MessagingApp.dll
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.pdb
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\MessagingApp.genruntimeconfig.cache
+C:\Users\preda\Desktop\Aplicatie-De-Mesagerie-DatabasesAdded\MessagingApp\obj\Debug\net9.0\ref\MessagingApp.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\appsettings.Development.json
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\appsettings.json
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\MessagingApp.staticwebassets.endpoints.json
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\MessagingApp.exe
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\MessagingApp.deps.json
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\MessagingApp.runtimeconfig.json
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\MessagingApp.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\MessagingApp.pdb
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Azure.Core.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Azure.Identity.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Humanizer.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.ClientModel.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.CodeDom.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Memory.Data.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.csproj.AssemblyReference.cache
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.AssemblyInfoInputs.cache
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.AssemblyInfo.cs
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.csproj.CoreCompileInputs.cache
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.MvcApplicationPartsAssemblyInfo.cs
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.MvcApplicationPartsAssemblyInfo.cache
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\scopedcss\bundle\MessagingApp.styles.css
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\staticwebassets.build.json
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\staticwebassets.development.json
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\Messagin.063D81F2.Up2Date
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\refint\MessagingApp.dll
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.pdb
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.genruntimeconfig.cache
+C:\GitProjects\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\ref\MessagingApp.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\appsettings.Development.json
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\appsettings.json
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\MessagingApp.staticwebassets.endpoints.json
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\MessagingApp.exe
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\MessagingApp.deps.json
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\MessagingApp.runtimeconfig.json
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\MessagingApp.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\MessagingApp.pdb
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Azure.Core.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Azure.Identity.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Humanizer.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.ClientModel.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.CodeDom.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Formats.Asn1.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Memory.Data.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Text.Json.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.csproj.AssemblyReference.cache
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.AssemblyInfoInputs.cache
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.AssemblyInfo.cs
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.csproj.CoreCompileInputs.cache
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.MvcApplicationPartsAssemblyInfo.cs
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.MvcApplicationPartsAssemblyInfo.cache
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\scopedcss\bundle\MessagingApp.styles.css
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\staticwebassets.build.json
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\staticwebassets.development.json
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\Messagin.063D81F2.Up2Date
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\refint\MessagingApp.dll
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.pdb
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\MessagingApp.genruntimeconfig.cache
+D:\Aplicatii C#\Aplicatie-De-Mesagerie-Messages_bug\MessagingApp\obj\Debug\net9.0\ref\MessagingApp.dll
