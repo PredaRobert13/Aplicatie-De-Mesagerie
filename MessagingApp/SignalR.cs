@@ -32,7 +32,7 @@ namespace MessagingApp.SignalR
             ConnToUser[Context.ConnectionId] = user;
             await Groups.AddToGroupAsync(Context.ConnectionId, user);
             var pendingDto = await _context.Messages
-                .Where(m => m.Receiver.ToLower() == user)   
+                .Where(m => m.Receiver == user)   
                 .OrderBy(m => m.Id)                      
                 .Select(m => new SendMessageDto
                 {
@@ -63,12 +63,12 @@ namespace MessagingApp.SignalR
                 throw new HubException("Mesaj invalid.");
             }
 
-            var receiver = dto.Receiver.ToLowerInvariant();
-            var receiverOnline = ConnToUser.Values.Any(v => v == receiver);
+            var receiverOnline = ConnToUser.Values.Any(v => v == dto.Receiver);
+
 
             if (receiverOnline)
             {
-                await Clients.Group(receiver).SendAsync("ReceiveMessage", dto);
+                await Clients.Group(dto.Receiver).SendAsync("ReceiveMessage", dto);
             }
             else
             {
@@ -90,7 +90,7 @@ namespace MessagingApp.SignalR
                 throw new HubException("Receiver is required.");
             var user = receiver.ToLowerInvariant();
             var list = await _context.Messages
-                .Where(m => m.Receiver.ToLower() == user)
+                .Where(m => m.Receiver == receiver)
                 .OrderBy(m => m.Id)
                 .Select(m => new SendMessageDto
                 {
@@ -101,7 +101,7 @@ namespace MessagingApp.SignalR
                 .ToListAsync();
             if (list.Count > 0)
             {
-                var toDelete = _context.Messages.Where(m => m.Receiver.ToLower() == user);
+                var toDelete = _context.Messages.Where(m => m.Receiver == receiver);
                 _context.Messages.RemoveRange(toDelete);
                 await _context.SaveChangesAsync();
             }
